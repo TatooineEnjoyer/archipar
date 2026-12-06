@@ -129,10 +129,15 @@ export default function Home() {
           aria-hidden="true"
         />
 
-        <img
-          src="/images/hero/hero-main.mp4"
-          alt="Банные комплексы ARCHIPAR"
-          className="absolute inset-0 z-[1] h-full w-full object-cover opacity-70"
+        <video
+          src="/videos/hero-main-loop.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-label="Банные комплексы ARCHIPAR"
+          className="absolute inset-0 z-[1] h-full w-full object-cover opacity-70 pointer-events-none"
         />
 
 
